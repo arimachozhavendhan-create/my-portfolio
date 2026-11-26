@@ -35,7 +35,7 @@ export const LOADER = {
 /* ───────────── 4. ABOUT ───────────── */
 export const ABOUT = {
   eyebrow: 'SOFTWARE ENGINEERING · AI & ML · DEVELOPMENT',
-  portrait: './assets/profile.jpeg',
+  portrait: 'https://arimachozhavendhan-create.github.io/my-portfolio/assets/profile.jpeg',
   portraitAlt: 'Portrait of Arima Chozha Vendhan',
   portraitCaption: 'Aspiring Software Engineer',
   paragraphs: [
