@@ -139,7 +139,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'AI-Assisted Ambulance Suite',
     subtitle: 'AI-powered emergency response system',
     category: 'Artificial Intelligence',
-    poster: '/assets/thumbnails/project-1-1.jpg',
+    poster: '/my-portfolio/images/ambulance.jpeg',
     description:
       'An AI-powered emergency response system designed to improve ambulance coordination and support faster emergency decision-making.',
     tags: ['Artificial Intelligence', 'Emergency Response', 'Software Development'],
@@ -150,7 +150,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'CrowdSafe AI',
     subtitle: 'Machine learning for safer events',
     category: 'Machine Learning',
-    poster: '/assets/thumbnails/project-2-1.jpg',
+    poster: '/my-portfolio/images/crowdsafe.jpeg',
     description:
       'An ML-based crime risk prediction project using event, crowd, weather, and time data to support safer event environments.',
     tags: ['Machine Learning', 'Prediction', 'Data Analysis'],
@@ -161,7 +161,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'DeepShield',
     subtitle: 'Deepfake detection and analysis',
     category: 'Artificial Intelligence',
-    poster: '/assets/thumbnails/project-3-1.jpg',
+    poster: '/my-portfolio/images/deepshield.jpeg',
     description:
       'A deepfake detection project combining CNN, eye-blink analysis, and FFT techniques, with suspicious-frame reporting.',
     tags: ['CNN', 'Deepfake Detection', 'FFT', 'Computer Vision'],
@@ -172,7 +172,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'Skill Connect Platform',
     subtitle: 'Connecting students with opportunities',
     category: 'Web Development',
-    poster: '/assets/thumbnails/project-4-1.jpg',
+    poster: '/my-portfolio/images/skillconnect.jpeg',
     description:
       'A web platform connecting students with skill-development opportunities, courses, and career resources. It includes registration, skill tracking, and personalised recommendations.',
     tags: ['HTML', 'CSS', 'JavaScript', 'Web Development'],
@@ -183,7 +183,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'Object Detection using OpenCV and YOLO',
     subtitle: 'Real-time object detection',
     category: 'Computer Vision',
-    poster: '/assets/thumbnails/project-5-1.jpg',
+    poster: '/my-portfolio/images/object-detection.jpeg',
     description:
       'A real-time object detection system that detects and classifies objects from live camera feeds with bounding-box localisation.',
     tags: ['OpenCV', 'YOLO', 'Python', 'Computer Vision'],
