@@ -21,7 +21,7 @@ export const HERO = {
   tagline: 'Building meaningful technology through code, creativity, and continuous learning.',
   primaryButton: 'EXPLORE MY WORK',
   secondaryButton: 'GET IN TOUCH',
-  image: '/assets/hero-red-bg.jpg',
+  image: '/assets/profile.jpg.jpg',
   imageAlt: 'Arima Chozha Vendhan portrait',
   imagePosition: '69% center',
 };
