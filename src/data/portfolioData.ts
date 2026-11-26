@@ -6,7 +6,7 @@
 export const SITE = {
   name: 'Arima Chozha Vendhan B',
   pageTitle: 'Arima Chozha Vendhan B – Software Engineer',
-  role: 'Aspiring Software Engineer | AI & ML Enthusiast | Full-Stack Developer',
+  role: 'Aspiring Software Engineer|AI & ML Enthusiast|Full-Stack Developer',
   email: 'arimachozhan8@gmail.com',
   phone: '919445570703',
   whatsappMessage: 'Hi Arima, I visited your portfolio and would like to get in touch.',
@@ -21,7 +21,7 @@ export const HERO = {
   tagline: 'Building meaningful technology through code, creativity, and continuous learning.',
   primaryButton: 'EXPLORE MY WORK',
   secondaryButton: 'GET IN TOUCH',
-  image: '/assets/profile.jpg.jpg',
+  image: './assets/profile.jpg.jpg',
   imageAlt: 'Arima Chozha Vendhan portrait',
   imagePosition: '69% center',
 };
