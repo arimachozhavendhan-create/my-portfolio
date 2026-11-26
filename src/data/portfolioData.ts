@@ -1,81 +1,121 @@
 /**
- * ╔══════════════════════════════════════════════════════════════╗
- * ║  THE ONLY FILE YOU NEED TO EDIT FOR TEXT CONTENT             ║
- * ║  (images live in /public – see README.md)                    ║
- * ╚══════════════════════════════════════════════════════════════╝
+ * ARIMA CHOZHA VENDHAN B - PERSONAL PORTFOLIO
  */
 
 /* ───────────── 1. BASIC INFO ───────────── */
 export const SITE = {
-  name: 'Your Name', // shown in navbar, footer, hero, about
-  pageTitle: 'Your Name – Your Role', // browser tab title
-  role: 'Your Role', // footer subtitle
-  email: 'you@example.com',
-  // digits only, with country code, no + or spaces (e.g. 919876543210)
-  phone: '910000000000',
-  whatsappMessage: 'Hi, I visited your portfolio and would like to get in touch.',
+  name: 'Arima Chozha Vendhan B',
+  pageTitle: 'Arima Chozha Vendhan B – Software Engineer',
+  role: 'Aspiring Software Engineer | AI & ML Enthusiast | Full-Stack Developer',
+  email: 'arimachozhan8@gmail.com',
+  phone: '919445570703',
+  whatsappMessage: 'Hi Arima, I visited your portfolio and would like to get in touch.',
   available: true,
 };
 
-/* ───────────── 2. HERO (top of page) ───────────── */
+/* ───────────── 2. HERO ───────────── */
 export const HERO = {
-  eyebrow: 'YOUR PROFESSION • YOUR SPECIALITY',
-  headline: 'YOUR NAME', // big text, use CAPS
-  roles: ['YOUR ROLE ONE', 'YOUR ROLE TWO'] as [string, string],
-  tagline: 'One sentence about what you do and the value you bring.',
+  eyebrow: 'SOFTWARE ENGINEERING • AI & MACHINE LEARNING',
+  headline: 'ARIMA CHOZHA VENDHAN',
+  roles: ['SOFTWARE ENGINEER', 'AI & ML ENTHUSIAST'] as [string, string],
+  tagline: 'Building meaningful technology through code, creativity, and continuous learning.',
   primaryButton: 'EXPLORE MY WORK',
-  secondaryButton: 'Get In Touch',
-  image: '/assets/hero-red-bg.jpg', // 1920x1080, subject on the RIGHT side
-  imageAlt: 'Portrait of Your Name',
-  imagePosition: '69% center', // CSS object-position fallback
+  secondaryButton: 'GET IN TOUCH',
+  image: '/assets/hero-red-bg.jpg',
+  imageAlt: 'Arima Chozha Vendhan portrait',
+  imagePosition: '69% center',
 };
 
 /* ───────────── 3. LOADING SCREEN ───────────── */
 export const LOADER = {
-  statement: 'YOUR ONE LINE STATEMENT GOES RIGHT HERE',
-  redWords: ['STATEMENT', 'HERE'], // words highlighted in red
+  statement: 'LEARNING TODAY. BUILDING TOMORROW.',
+  redWords: ['BUILDING', 'TOMORROW'],
 };
 
 /* ───────────── 4. ABOUT ───────────── */
 export const ABOUT = {
-  eyebrow: 'Your Role · Your Field · Your Strength',
-  portrait: '/media/profile.webp', // 4:5 portrait photo
-  portraitAlt: 'Portrait of Your Name',
-  portraitCaption: 'Your Title', // small red text under the name on the photo
+  eyebrow: 'SOFTWARE ENGINEERING · AI & ML · DEVELOPMENT',
+  portrait: '/media/profile.webp',
+  portraitAlt: 'Portrait of Arima Chozha Vendhan',
+  portraitCaption: 'Aspiring Software Engineer',
   paragraphs: [
-    'First paragraph: who you are and what you do, in one or two sentences.',
-    'Second paragraph: what you care about, how you work, or what you are looking for.',
+    'I am Arima Chozha Vendhan B, a Computer Science and Engineering student at Chennai Institute of Technology, pursuing my B.E. with a CGPA of 9.34/10. I have a strong foundation in programming, problem-solving, and software development.',
+    'I am passionate about exploring emerging technologies and developing practical solutions in software development, artificial intelligence, machine learning, and computer vision. I continuously learn, participate in hackathons, and seek opportunities to contribute to impactful projects.',
   ],
-  technologies: ['Skill One', 'Skill Two', 'Skill Three', 'Skill Four', 'Skill Five', 'Skill Six'],
-  focus: ['Focus Area One', 'Focus Area Two', 'Focus Area Three'],
+  technologies: [
+    'C++',
+    'Python',
+    'JavaScript',
+    'Machine Learning',
+    'SQL',
+    'Git & GitHub',
+  ],
+  focus: [
+    'Software Development',
+    'Artificial Intelligence',
+    'Problem Solving',
+  ],
 };
 
-/* ───────────── 5. SOCIAL LINKS (footer) ───────────── */
+/* ───────────── 5. SOCIAL LINKS ───────────── */
 export const SOCIALS = [
-  { id: 'github', label: 'GitHub', href: 'https://github.com/your-username' },
-  { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/in/your-username' },
+  {
+    id: 'github',
+    label: 'GitHub',
+    href: 'https://github.com/arimachozhavendhan-create',
+  },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/arima-chozha-vendhan-330528383',
+  },
 ] as const;
 
-/* ───────────── 6. TECHNICAL SKILLS (6 cards look best) ───────────── */
+/* ───────────── 6. TECHNICAL SKILLS ───────────── */
 export const SKILL_CARDS: { name: string; category: string; level: string }[] = [
-  { name: 'Skill One', category: 'Tool A · Tool B', level: 'Advanced' },
-  { name: 'Skill Two', category: 'Tool A · Tool B', level: 'Advanced' },
-  { name: 'Skill Three', category: 'Tool A · Tool B', level: 'Proficient' },
-  { name: 'Skill Four', category: 'Tool A · Tool B', level: 'Proficient' },
-  { name: 'Skill Five', category: 'Tool A · Tool B', level: 'Proficient' },
-  { name: 'Skill Six', category: 'Tool A · Tool B', level: 'Proficient' },
+  {
+    name: 'Programming Languages',
+    category: 'C · C++ · Python · Java (Basics)',
+    level: 'Technical Skills',
+  },
+  {
+    name: 'Web Development',
+    category: 'HTML · CSS · JavaScript',
+    level: 'Technical Skills',
+  },
+  {
+    name: 'Artificial Intelligence',
+    category: 'AI · Machine Learning',
+    level: 'Basic Knowledge',
+  },
+  {
+    name: 'Database Management',
+    category: 'DBMS · SQL',
+    level: 'Technical Skills',
+  },
+  {
+    name: 'Developer Tools',
+    category: 'Git · GitHub',
+    level: 'Technical Skills',
+  },
+  {
+    name: 'Computer Vision',
+    category: 'OpenCV · YOLO',
+    level: 'Project Experience',
+  },
 ];
 
-/* ───────────── 6b. TECH STACK STRIP (logos under the skills) ─────────────
- * Use names with a built-in logo: React, JavaScript, Python, FastAPI, PostgreSQL,
- * Supabase, SQLite, Three.js, GSAP. Any other name still shows as a lettered badge. */
-export const TECH_STACK: string[] = ['React', 'JavaScript', 'Python', 'PostgreSQL', 'Three.js', 'GSAP'];
+/* ───────────── 6b. TECH STACK ───────────── */
+export const TECH_STACK: string[] = [
+  'Python',
+  'JavaScript',
+  'C++',
+  'HTML',
+  'CSS',
+  'Java',
+];
 
-/* ───────────── 7. PROJECTS ─────────────
- * Thumbnails: put project-<n>-1.jpg, -2.jpg, -3.jpg in /public/assets/thumbnails/
- * (card cycles through 1-3). Set poster to the "-1.jpg" file.
- * Add liveUrl / repoUrl to show "View Live" / "View Code" buttons.
- * 6 or 9 projects fill the 3D grid best. */
+/* ───────────── 7. PROJECTS ───────────── */
 export interface Project {
   id: string;
   title: string;
@@ -94,83 +134,106 @@ export interface Project {
 
 export const PORTFOLIO_PROJECTS: Project[] = [
   {
-    id: 'project-one',
+    id: 'ai-ambulance-suite',
     kind: 'software',
-    title: 'Project One',
-    subtitle: 'One-line subtitle',
-    category: 'Category One',
+    title: 'AI-Assisted Ambulance Suite',
+    subtitle: 'AI-powered emergency response system',
+    category: 'Artificial Intelligence',
     poster: '/assets/thumbnails/project-1-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
-    // liveUrl: 'https://example.com',
-    // repoUrl: 'https://github.com/your-username/project-one',
+    description:
+      'An AI-powered emergency response system designed to improve ambulance coordination and support faster emergency decision-making.',
+    tags: ['Artificial Intelligence', 'Emergency Response', 'Software Development'],
   },
   {
-    id: 'project-two',
+    id: 'crowdsafe-ai',
     kind: 'software',
-    title: 'Project Two',
-    subtitle: 'One-line subtitle',
-    category: 'Category Two',
+    title: 'CrowdSafe AI',
+    subtitle: 'Machine learning for safer events',
+    category: 'Machine Learning',
     poster: '/assets/thumbnails/project-2-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
+    description:
+      'An ML-based crime risk prediction project using event, crowd, weather, and time data to support safer event environments.',
+    tags: ['Machine Learning', 'Prediction', 'Data Analysis'],
   },
   {
-    id: 'project-three',
+    id: 'deepshield',
     kind: 'software',
-    title: 'Project Three',
-    subtitle: 'One-line subtitle',
-    category: 'Category One',
+    title: 'DeepShield',
+    subtitle: 'Deepfake detection and analysis',
+    category: 'Artificial Intelligence',
     poster: '/assets/thumbnails/project-3-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
+    description:
+      'A deepfake detection project combining CNN, eye-blink analysis, and FFT techniques, with suspicious-frame reporting.',
+    tags: ['CNN', 'Deepfake Detection', 'FFT', 'Computer Vision'],
   },
   {
-    id: 'project-four',
+    id: 'skill-connect',
     kind: 'software',
-    title: 'Project Four',
-    subtitle: 'One-line subtitle',
-    category: 'Category Two',
+    title: 'Skill Connect Platform',
+    subtitle: 'Connecting students with opportunities',
+    category: 'Web Development',
     poster: '/assets/thumbnails/project-4-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
+    description:
+      'A web platform connecting students with skill-development opportunities, courses, and career resources. It includes registration, skill tracking, and personalised recommendations.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Web Development'],
   },
   {
-    id: 'project-five',
+    id: 'object-detection',
     kind: 'software',
-    title: 'Project Five',
-    subtitle: 'One-line subtitle',
-    category: 'Category One',
+    title: 'Object Detection using OpenCV and YOLO',
+    subtitle: 'Real-time object detection',
+    category: 'Computer Vision',
     poster: '/assets/thumbnails/project-5-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
-  },
-  {
-    id: 'project-six',
-    kind: 'software',
-    title: 'Project Six',
-    subtitle: 'One-line subtitle',
-    category: 'Category Two',
-    poster: '/assets/thumbnails/project-6-1.jpg',
-    description: 'Two sentences about what this project does, who it is for and what you did.',
-    tags: ['Tag One', 'Tag Two', 'Tag Three'],
+    description:
+      'A real-time object detection system that detects and classifies objects from live camera feeds with bounding-box localisation.',
+    tags: ['OpenCV', 'YOLO', 'Python', 'Computer Vision'],
   },
 ];
 
 /* ───────────── 8. SERVICES & PRICING ───────────── */
 export const SERVICES_PRICING = [
-  { id: 'service-1', title: 'Service One', priceLabel: 'Starts from', price: '₹0,000', featured: true },
-  { id: 'service-2', title: 'Service Two', priceLabel: 'Starts from', price: '₹0,000', featured: false },
-  { id: 'service-3', title: 'Service Three', priceLabel: 'From – to', price: '₹0,000 – ₹0,000', featured: false },
-  { id: 'service-4', title: 'Service Four', priceLabel: 'From – to', price: '₹0,000 – ₹0,000', featured: false },
-  { id: 'service-5', title: 'Service Five', priceLabel: 'From – to', price: '₹0,000 – ₹0,000', featured: false },
+  {
+    id: 'service-1',
+    title: 'Web Development',
+    priceLabel: 'Collaboration',
+    price: 'Open to opportunities',
+    featured: true,
+  },
+  {
+    id: 'service-2',
+    title: 'AI & Machine Learning',
+    priceLabel: 'Collaboration',
+    price: 'Open to opportunities',
+    featured: false,
+  },
+  {
+    id: 'service-3',
+    title: 'Python Development',
+    priceLabel: 'Collaboration',
+    price: 'Open to opportunities',
+    featured: false,
+  },
+  {
+    id: 'service-4',
+    title: 'Computer Vision',
+    priceLabel: 'Collaboration',
+    price: 'Open to opportunities',
+    featured: false,
+  },
+  {
+    id: 'service-5',
+    title: 'App Development',
+    priceLabel: 'Collaboration',
+    price: 'Open to opportunities',
+    featured: false,
+  },
 ] as const;
 
-/* ───────────── 9. HEADLINE NUMBERS (under hero) ───────────── */
+/* ───────────── 9. HEADLINE NUMBERS ───────────── */
 export const CLIENT_STATS = [
-  { id: 'stat-1', value: 10, suffix: '+', label: 'Stat One' },
-  { id: 'stat-2', value: 5, suffix: '+', label: 'Stat Two' },
-  { id: 'stat-3', value: 3, suffix: '+', label: 'Stat Three' },
+  { id: 'stat-1', value: 300, suffix: '+', label: 'LeetCode Problems Solved' },
+  { id: 'stat-2', value: 200, suffix: '+', label: 'SkillRack Problems Solved' },
+  { id: 'stat-3', value: 7, suffix: '', label: 'Hackathons Participated' },
 ] as const;
 
 /* Derived – do not edit */
